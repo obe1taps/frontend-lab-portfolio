@@ -76,7 +76,7 @@ describe('Обучение', () => {
     renderRoute('/bookmarks')
     expect(await screen.findByRole('link', { name: /Переменные/ })).toBeDefined()
     fireEvent.click(screen.getByRole('button', { name: 'Удалить из избранного' }))
-    expect(screen.getByRole('heading', { name: 'Пока пусто' })).toBeDefined()
+    expect(await screen.findByRole('heading', { name: 'Пока пусто' })).toBeDefined()
   })
 
   it('скрывает ответы до проверки и при повторном прохождении', async () => {
