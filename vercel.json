@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "VITE_PUBLIC_REGISTRATION=false VITE_HCAPTCHA_SITE_KEY= npm run build",
+  "headers": [
+    { "source": "/(.*)", "headers": [{ "key": "Referrer-Policy", "value": "no-referrer" }, { "key": "X-Content-Type-Options", "value": "nosniff" }] },
+    { "source": "/:private(app|demo|data|login|register|forgot-password|reset-password|confirm-email|learn|practice|quiz|review|interview|progress|bookmarks|settings)/:rest*", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+  ],
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}

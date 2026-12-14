@@ -1,0 +1,67 @@
+{
+  "name": "frontend-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24.0.0"
+  },
+  "overrides": {
+    "monaco-editor": {
+      "dompurify": "3.5.1"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "audit": "npm run audit:catalog",
+    "audit:catalog": "vitest run src/entities/curriculum src/entities/practice/execution.test.ts src/entities/practice/typescript-catalog.test.ts src/entities/practice/framework-catalog.test.ts",
+    "test:browser": "playwright test",
+    "test:watch": "vitest",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@jitl/quickjs-singlefile-browser-release-sync": "^0.32.0",
+    "@radix-ui/react-slot": "^1.2.3",
+    "@supabase/supabase-js": "^2.119.2",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "highlight.js": "^11.12.0",
+    "lucide-react": "^0.545.0",
+    "monaco-editor": "^0.58.0",
+    "quickjs-emscripten-core": "^0.32.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router": "^7.9.6",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.3.1",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.0",
+    "@eslint/js": "^10.0.0",
+    "@playwright/test": "^1.65.1",
+    "@reduxjs/toolkit": "2.15.0",
+    "@tailwindcss/vite": "^4.1.17",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^22.19.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "esbuild": "0.28.2",
+    "eslint": "^10.0.0",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "jsdom": "^27.2.0",
+    "react-redux": "9.3.1",
+    "tailwindcss": "^4.1.17",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.47.0",
+    "vite": "^7.2.4",
+    "vitest": "^4.0.14",
+    "yaml": "^2.9.1"
+  }
+}
